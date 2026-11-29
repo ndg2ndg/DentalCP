@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-28T19:43:24.120Z",
-  "displayCount": 687,
-  "totalCount": 813,
+  "lastUpdated": "2026-11-29T06:26:08.163Z",
+  "displayCount": 686,
+  "totalCount": 812,
   "business": {
     "name": "Dental Center Pediatrics",
     "phone": "(508) 830-1212",
@@ -89,7 +89,7 @@
       }
     ],
     "avgRating": 4.9,
-    "reviewCount": 687,
+    "reviewCount": 686,
     "social": {
       "googleUrl": "https://www.google.com/maps/place/Dental+Center+Pediatrics/@41.9526888,-70.7109409,17z/data=!3m1!4b1!4m5!3m4!1s0x0:0xcfe3333f40d6c670!8m2!3d41.9526888!4d-70.7087522",
       "facebookUrl": "https://www.facebook.com/DentalCenterPediatrics/",
@@ -105,7 +105,7 @@
         "sourceName": "Google",
         "sourceAlias": "google",
         "avgRating": 4.74,
-        "reviewCount": 520
+        "reviewCount": 519
       },
       {
         "sourceName": "Wellness",
@@ -141,7 +141,7 @@
     "ratings": [
       {
         "rating": 5,
-        "reviewCount": 648
+        "reviewCount": 647
       },
       {
         "rating": 4,
@@ -172,7 +172,7 @@
         "sourceName": "Google",
         "sourceAlias": "google",
         "avgRating": 4.74,
-        "reviewCount": 520
+        "reviewCount": 519
       },
       {
         "sourceName": "Wellness",
@@ -234,7 +234,7 @@
       },
       {
         "rating": 5,
-        "reviewCount": 655
+        "reviewCount": 654
       }
     ]
   },
@@ -3620,21 +3620,6 @@
       "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
       "response": "Thank you so much, Keryl. We really appreciate you taking the time out to share your experience with us.\n\nCheers,\n\nDental Center Pediatrics ",
       "responseDate": "May 13, 2023 05:22 AM"
-    },
-    {
-      "reviewId": "5421315435445437345",
-      "rating": 5,
-      "status": "Published",
-      "comment": "Great experience!",
-      "reviewer": {
-        "name": "Soraya Diaz",
-        "thumbnail": "https://ddjkm7nmu27lx.cloudfront.net/445437345/a866fd0c51b44a5d924cdc79f35773f9.png"
-      },
-      "reviewDate": "May 04, 2023",
-      "sourceName": "Google",
-      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
-      "response": "Thank you so much for your kind words, Soraya. We really appreciate you taking the time out to share your experience with us.\n\nCheers,\n\nDental Center Pediatrics",
-      "responseDate": "May 04, 2023 08:25 PM"
     },
     {
       "reviewId": "3396214655247143952",
@@ -14662,21 +14647,6 @@
       "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
       "response": "Dear Beatriz,\nThank you for sharing your feedback regarding your recent experiences at Dental Center Pediatrics. We value your long-term loyalty and appreciate your concerns about the decline in our service quality. Please accept my sincere apologies for any inconvenience or frustration you have encountered.\n\nWe strive to provide excellent dental care and ensure smooth appointment scheduling for all our patients. Our policy regarding tardiness aims to maintain fairness and respect for everyone's time. While we understand that unforeseen circumstances may occasionally cause delays, adhering to the allotted appointment times helps us maintain a well-managed schedule to accommodate all patients effectively.\nHowever, it appears there may have been some miscommunication or lack of clarity in our staff's interactions with you, which resulted in a less than satisfactory experience. We deeply regret any inconvenience caused by the lack of communication or the 45-minute wait you mentioned. Our team is committed to addressing and rectifying such issues promptly.\nOnce again, we apologize for any inconvenience caused, and we look forward to resolving this matter to your satisfaction. Thank you for choosing Dental Center Pediatrics as your dental care provider, and we remain committed to providing exceptional service for your children.\n\nSincerely,\nBill Korsavvas\nOffice Manager\nDental Center Pediatrics",
       "responseDate": "May 15, 2023 08:00 PM"
-    },
-    {
-      "reviewId": "5421315435445437345",
-      "rating": 5,
-      "status": "Published",
-      "comment": "Great experience!",
-      "reviewer": {
-        "name": "Soraya Diaz",
-        "thumbnail": "https://ddjkm7nmu27lx.cloudfront.net/445437345/a866fd0c51b44a5d924cdc79f35773f9.png"
-      },
-      "reviewDate": "May 04, 2023",
-      "sourceName": "Google",
-      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
-      "response": "Thank you so much for your kind words, Soraya. We really appreciate you taking the time out to share your experience with us.\n\nCheers,\n\nDental Center Pediatrics",
-      "responseDate": "May 04, 2023 08:25 PM"
     },
     {
       "reviewId": "3396214655247143952",
