@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T01:40:50.808Z",
+  "lastUpdated": "2026-12-03T06:37:27.641Z",
   "displayCount": 686,
   "totalCount": 812,
   "business": {
@@ -306,6 +306,21 @@
     }
   ],
   "reviews": [
+    {
+      "reviewId": "153352772597845682",
+      "rating": 5,
+      "status": "Published",
+      "comment": "I love this place awesome people awesome for kids",
+      "reviewer": {
+        "name": "Kelli Mcgrath",
+        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKCtuROqQorw-RLSo-4htS3aYqjVzv4XI_GFXBDYnx3XzUuDg=s120-c-rp-mo-ba12-br100"
+      },
+      "reviewDate": "Dec 01, 2026",
+      "sourceName": "Google",
+      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
+      "response": "Thank you so much for your kind words, Kelli. We really appreciate you taking the time out to share your experience with us.\n\nCheers,\n\nDental Center Pediatrics",
+      "responseDate": "Dec 02, 2026 09:53 AM"
+    },
     {
       "reviewId": "5421315295445437331",
       "rating": 5,
@@ -2165,21 +2180,6 @@
       "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
       "response": "Thank you so much for your kind words, Aline. We really appreciate you taking the time out to share your experience with us.\n\nCheers,\n\nDental Center Pediatrics",
       "responseDate": "Oct 03, 2024 08:57 PM"
-    },
-    {
-      "reviewId": "153352772597845682",
-      "rating": 5,
-      "status": "Published",
-      "comment": "I love this place awesome people exclant for kids",
-      "reviewer": {
-        "name": "Kelli Mcgrath",
-        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKCtuROqQorw-RLSo-4htS3aYqjVzv4XI_GFXBDYnx3XzUuDg=s120-c-rp-mo-ba4-br100"
-      },
-      "reviewDate": "Oct 02, 2024",
-      "sourceName": "Google",
-      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
-      "response": "",
-      "responseDate": ""
     },
     {
       "reviewId": "2927227645210473893",
@@ -10599,6 +10599,21 @@
   ],
   "allReviews": [
     {
+      "reviewId": "153352772597845682",
+      "rating": 5,
+      "status": "Published",
+      "comment": "I love this place awesome people awesome for kids",
+      "reviewer": {
+        "name": "Kelli Mcgrath",
+        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKCtuROqQorw-RLSo-4htS3aYqjVzv4XI_GFXBDYnx3XzUuDg=s120-c-rp-mo-ba12-br100"
+      },
+      "reviewDate": "Dec 01, 2026",
+      "sourceName": "Google",
+      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
+      "response": "Thank you so much for your kind words, Kelli. We really appreciate you taking the time out to share your experience with us.\n\nCheers,\n\nDental Center Pediatrics",
+      "responseDate": "Dec 02, 2026 09:53 AM"
+    },
+    {
       "reviewId": "5421315295445437331",
       "rating": 5,
       "status": "Published",
@@ -12802,21 +12817,6 @@
       "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
       "response": "Thank you so much for your kind words, Aline. We really appreciate you taking the time out to share your experience with us.\n\nCheers,\n\nDental Center Pediatrics",
       "responseDate": "Oct 03, 2024 08:57 PM"
-    },
-    {
-      "reviewId": "153352772597845682",
-      "rating": 5,
-      "status": "Published",
-      "comment": "I love this place awesome people exclant for kids",
-      "reviewer": {
-        "name": "Kelli Mcgrath",
-        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKCtuROqQorw-RLSo-4htS3aYqjVzv4XI_GFXBDYnx3XzUuDg=s120-c-rp-mo-ba4-br100"
-      },
-      "reviewDate": "Oct 02, 2024",
-      "sourceName": "Google",
-      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
-      "response": "",
-      "responseDate": ""
     },
     {
       "reviewId": "2927227645210473893",
