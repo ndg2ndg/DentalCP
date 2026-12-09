@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-08T17:53:14.921Z",
+  "lastUpdated": "2026-12-09T03:26:48.770Z",
   "displayCount": 687,
-  "totalCount": 813,
+  "totalCount": 814,
   "business": {
     "name": "Dental Center Pediatrics",
     "phone": "(508) 830-1212",
@@ -208,13 +208,13 @@
         "sourceName": "Direct Feedback",
         "sourceAlias": "direct_feedback",
         "avgRating": 0,
-        "reviewCount": 77
+        "reviewCount": 78
       }
     ],
     "ratings": [
       {
         "rating": 0,
-        "reviewCount": 91
+        "reviewCount": 92
       },
       {
         "rating": 1,
@@ -10614,6 +10614,21 @@
   ],
   "allReviews": [
     {
+      "reviewId": "6080787350511160084",
+      "rating": 0,
+      "status": "Parked",
+      "comment": "We had the appointment card for my son’s visit today and the time listed was 2:30pm. Our text reminders came in with the time 2:15 for some reason. I thought perhaps you prefer 15 mins ahead of time check in.  We arrived at 2:20 and checked in. We waited till after 3 pm to be called in and didn’t have the exam til about 3:15pm. This is not the first time we’ve agreed to an appointment time only to have the time changed on us without knowing. If you plan on bumping things up can we at least get a phone call asking us if that’s ok?",
+      "reviewer": {
+        "name": "Gabriel Boyle",
+        "thumbnail": "https://d3cnqzq0ivprch.cloudfront.net/prod/css/images/default-profile.png"
+      },
+      "reviewDate": "Dec 08, 2026",
+      "sourceName": "Direct Feedback",
+      "reviewUrl": "https://birdeye.com/dental-center-pediatrics-151691706474903",
+      "response": "",
+      "responseDate": ""
+    },
+    {
       "reviewId": "6078406115510922832",
       "rating": 5,
       "status": "Published",
@@ -12252,7 +12267,7 @@
       "reviewId": "4210440745324844956",
       "rating": 5,
       "status": "Published",
-      "comment": "They treated my daughter withwith kindness and care❤️",
+      "comment": "They treated my daughter withwith kindness and care��️",
       "reviewer": {
         "name": "Jenna Romsey",
         "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLrFZZCOoVdRypxY2p4BYmWenlW5OrcnaL542SYNU9StnxgKg=s120-c-rp-mo-br100"
