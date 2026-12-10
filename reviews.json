@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-09T20:15:22.563Z",
-  "displayCount": 687,
-  "totalCount": 814,
+  "lastUpdated": "2026-12-10T13:45:15.257Z",
+  "displayCount": 688,
+  "totalCount": 815,
   "business": {
     "name": "Dental Center Pediatrics",
     "phone": "(508) 830-1212",
@@ -89,7 +89,7 @@
       }
     ],
     "avgRating": 4.9,
-    "reviewCount": 687,
+    "reviewCount": 688,
     "social": {
       "googleUrl": "https://www.google.com/maps/place/Dental+Center+Pediatrics/@41.9526888,-70.7109409,17z/data=!3m1!4b1!4m5!3m4!1s0x0:0xcfe3333f40d6c670!8m2!3d41.9526888!4d-70.7087522",
       "facebookUrl": "https://www.facebook.com/DentalCenterPediatrics/",
@@ -104,8 +104,8 @@
       {
         "sourceName": "Google",
         "sourceAlias": "google",
-        "avgRating": 4.74,
-        "reviewCount": 520
+        "avgRating": 4.75,
+        "reviewCount": 521
       },
       {
         "sourceName": "Wellness",
@@ -141,11 +141,11 @@
     "ratings": [
       {
         "rating": 5,
-        "reviewCount": 648
+        "reviewCount": 650
       },
       {
         "rating": 4,
-        "reviewCount": 21
+        "reviewCount": 20
       },
       {
         "rating": 3,
@@ -171,8 +171,8 @@
       {
         "sourceName": "Google",
         "sourceAlias": "google",
-        "avgRating": 4.74,
-        "reviewCount": 520
+        "avgRating": 4.75,
+        "reviewCount": 521
       },
       {
         "sourceName": "Wellness",
@@ -230,11 +230,11 @@
       },
       {
         "rating": 4,
-        "reviewCount": 22
+        "reviewCount": 21
       },
       {
         "rating": 5,
-        "reviewCount": 655
+        "reviewCount": 657
       }
     ]
   },
@@ -306,6 +306,36 @@
     }
   ],
   "reviews": [
+    {
+      "reviewId": "6083552965511435653",
+      "rating": 5,
+      "status": "Published",
+      "comment": "Always happy to walk in to get the best care for my daughter !",
+      "reviewer": {
+        "name": "Leanne Long",
+        "thumbnail": "https://ddjkm7nmu27lx.cloudfront.net/511435653/8adc76087ef44d2797a50c6d554a9094.png"
+      },
+      "reviewDate": "Dec 09, 2026",
+      "sourceName": "Google",
+      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
+      "response": "Thank you so much for your kind words, Leanne. We really appreciate you taking the time out to share your experience with us.\n\nCheers,\n\nDental Center Pediatrics",
+      "responseDate": "Dec 09, 2026 07:30 PM"
+    },
+    {
+      "reviewId": "1745430185113308685",
+      "rating": 5,
+      "status": "Published",
+      "comment": "My son was actually saying to me on the way home, how nice everyone is in the office especially The dentist",
+      "reviewer": {
+        "name": "Jean Vasconcelos",
+        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIq8hsOwtyq87XNqHl54Uu89ts6jHoqvl2IGoBNbvy9fWIi4w=s120-c-rp-mo-br100"
+      },
+      "reviewDate": "Dec 09, 2026",
+      "sourceName": "Google",
+      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
+      "response": "Thank you so much for your kind words, Jean. We really appreciate you taking the time out to share your experience with us.\n\nCheers,\n\nDental Center Pediatrics",
+      "responseDate": "Dec 09, 2026 07:27 PM"
+    },
     {
       "reviewId": "6078406115510922832",
       "rating": 5,
@@ -6817,21 +6847,6 @@
       "responseDate": ""
     },
     {
-      "reviewId": "1745430184113308685",
-      "rating": 4,
-      "status": "Published",
-      "comment": "",
-      "reviewer": {
-        "name": "Jean Vasconcelos",
-        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIq8hsOwtyq87XNqHl54Uu89ts6jHoqvl2IGoBNbvy9fWIi4w=s120-c-rp-mo-br100"
-      },
-      "reviewDate": "Jan 30, 2019",
-      "sourceName": "Google",
-      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
-      "response": "",
-      "responseDate": ""
-    },
-    {
       "reviewId": "1743263045113110898",
       "rating": 5,
       "status": "Published",
@@ -10613,6 +10628,36 @@
     }
   ],
   "allReviews": [
+    {
+      "reviewId": "6083552965511435653",
+      "rating": 5,
+      "status": "Published",
+      "comment": "Always happy to walk in to get the best care for my daughter !",
+      "reviewer": {
+        "name": "Leanne Long",
+        "thumbnail": "https://ddjkm7nmu27lx.cloudfront.net/511435653/8adc76087ef44d2797a50c6d554a9094.png"
+      },
+      "reviewDate": "Dec 09, 2026",
+      "sourceName": "Google",
+      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
+      "response": "Thank you so much for your kind words, Leanne. We really appreciate you taking the time out to share your experience with us.\n\nCheers,\n\nDental Center Pediatrics",
+      "responseDate": "Dec 09, 2026 07:30 PM"
+    },
+    {
+      "reviewId": "1745430185113308685",
+      "rating": 5,
+      "status": "Published",
+      "comment": "My son was actually saying to me on the way home, how nice everyone is in the office especially The dentist",
+      "reviewer": {
+        "name": "Jean Vasconcelos",
+        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIq8hsOwtyq87XNqHl54Uu89ts6jHoqvl2IGoBNbvy9fWIi4w=s120-c-rp-mo-br100"
+      },
+      "reviewDate": "Dec 09, 2026",
+      "sourceName": "Google",
+      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
+      "response": "Thank you so much for your kind words, Jean. We really appreciate you taking the time out to share your experience with us.\n\nCheers,\n\nDental Center Pediatrics",
+      "responseDate": "Dec 09, 2026 07:27 PM"
+    },
     {
       "reviewId": "6080787350511160084",
       "rating": 0,
@@ -18663,21 +18708,6 @@
         "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLXw0oNAckrKR8KmQyQfDylK1Mq3Iwnqxic2iq7XUVApwo6z8H4=s120-c-rp-mo-br100"
       },
       "reviewDate": "Feb 23, 2019",
-      "sourceName": "Google",
-      "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
-      "response": "",
-      "responseDate": ""
-    },
-    {
-      "reviewId": "1745430184113308685",
-      "rating": 4,
-      "status": "Published",
-      "comment": "",
-      "reviewer": {
-        "name": "Jean Vasconcelos",
-        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIq8hsOwtyq87XNqHl54Uu89ts6jHoqvl2IGoBNbvy9fWIi4w=s120-c-rp-mo-br100"
-      },
-      "reviewDate": "Jan 30, 2019",
       "sourceName": "Google",
       "reviewUrl": "https://www.google.com/maps/place/Dental%2BCenter%2BPediatrics/data=!4m2!3m1!1s0x89e4bb796d95b6bd:0xcfe3333f40d6c670?cid=14979873132328175216&place_id=ChIJvbaVbXm75IkRcMbWQD8z488",
       "response": "",
