@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-18T21:42:48.798Z",
+  "lastUpdated": "2026-12-19T04:29:57.434Z",
   "displayCount": 688,
-  "totalCount": 815,
+  "totalCount": 816,
   "business": {
     "name": "Dental Center Pediatrics",
     "phone": "(508) 830-1212",
@@ -208,13 +208,13 @@
         "sourceName": "Direct Feedback",
         "sourceAlias": "direct_feedback",
         "avgRating": 0,
-        "reviewCount": 78
+        "reviewCount": 79
       }
     ],
     "ratings": [
       {
         "rating": 0,
-        "reviewCount": 92
+        "reviewCount": 93
       },
       {
         "rating": 1,
@@ -10628,6 +10628,21 @@
     }
   ],
   "allReviews": [
+    {
+      "reviewId": "6099817100513054062",
+      "rating": 0,
+      "status": "Parked",
+      "comment": "We have been patients at your office for approximately seven years, which makes this experience especially disappointing.\nI recently brought two of my children in for their dental cleaning appointments. Unfortunately, the hygienist (I believe her name is Mindy) did a very poor and careless job cleaning both of their teeth. She was extremely rough during the procedure and actually injured their gums, causing irritation and redness.\nHonestly, the way she handled the cleaning made me feel as though she was rushing through the procedure rather than providing proper care to my children. It was unacceptable and far below the level of professionalism and attention I would expect from your office.\nI am extremely upset that someone can be paid for providing such poor-quality care while our insurance is being billed for dental cleanings that were not properly performed.\nAfter seven years of trusting your office with my children's dental care, I expected much better. I would appreciate it if you took this complaint seriously, looked into what happened, and addressed the situation appropriately. My children's comfort and safety should always come first.",
+      "reviewer": {
+        "name": "Sophia Becciv",
+        "thumbnail": "https://d3cnqzq0ivprch.cloudfront.net/prod/css/images/default-profile.png"
+      },
+      "reviewDate": "Dec 18, 2026",
+      "sourceName": "Direct Feedback",
+      "reviewUrl": "https://birdeye.com/dental-center-pediatrics-151691706474903",
+      "response": "",
+      "responseDate": ""
+    },
     {
       "reviewId": "6083552965511435653",
       "rating": 5,
